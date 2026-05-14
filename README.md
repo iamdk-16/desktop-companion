@@ -9,7 +9,7 @@ An animated OLED desktop companion built on ESP32. Shows expressive character an
 
 ## Features
 
-- 29 OLED animations (expressions, effects, characters)
+- 14 OLED animations (expressions, effects, characters)
 - Startup logo
 - Tap touch sensor to cycle animations
 - Random or sequential animation mode
