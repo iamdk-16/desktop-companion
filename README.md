@@ -7,6 +7,15 @@ An animated OLED desktop companion built on ESP32. Shows expressive character an
 
 ---
 
+## Preview
+
+![DK Companion Front](images/image1.jpg)
+![DK Companion Internals](images/image2.jpg)
+
+## Circuit Diagram
+
+![Circuit Diagram](circuit%20diagram/circuit_diagram.png)
+
 ## Features
 
 - 14 OLED animations (expressions, effects, characters)
